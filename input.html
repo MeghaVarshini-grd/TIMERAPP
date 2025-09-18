@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Set Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⏳ Set Timer</h1>
+
+    <!-- Category Buttons -->
+    <div class="buttons">
+      <button onclick="toggleCategory('eggs-section')">🥚 Eggs</button>
+      <button onclick="toggleCategory('tea-section')">🍵 Tea</button>
+    </div>
+
+    <!-- Egg timers (hidden by default) -->
+    <div id="eggs-section" class="hidden">
+      <h2>🥚 Egg Timers</h2>
+      <div class="buttons" id="egg-buttons"></div>
+    </div>
+
+    <!-- Tea timers (hidden by default) -->
+    <div id="tea-section" class="hidden">
+      <h2>🍵 Tea Timers</h2>
+      <div class="buttons" id="tea-buttons"></div>
+    </div>
+
+    <!-- Custom input -->
+    <h2>⏰ Custom Timer</h2>
+    <div class="custom">
+      <input type="number" id="hours" placeholder="Hours" min="0">
+      <input type="number" id="minutes" placeholder="Minutes" min="0">
+      <input type="number" id="seconds" placeholder="Seconds" min="0">
+      <button onclick="goToTimer()">Start</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
